@@ -1,33 +1,37 @@
 /* Change these two colors to customize the site's look. */
-:root {
+/* :root {
   --background: #f4f6eb;
   --text: #1f2933;
 }
 
 * {
   box-sizing: border-box;
-}
+} */
 
 
-.bg-text {
-    background-color: #aaa;
-    overflow: hidden;
-    padding: 20px 20px 100px 20px;
-    position: relative;
-    width: 400px;
+
+:root {
+  --background: #f5f4f4;
+  --text: #1f2933;
 }
+
+* {
+  box-sizing: border-box;
+} 
+
+
 .bg-text::after {
-    color: #fff;
+    color: #ffffffb0;
+    font: Courier;
     content: attr(data-bg-text);
     display: block;
-    font-size: 80px;
+    font-size: 280px;
     line-height: 1;
     position: absolute;
-    bottom: -15px;
-    right: 10px;
+    bottom: -40px;
+    right: 15px;
+    z-index: -1;
 }
-
-
 
 body {
   margin: 0;
@@ -72,7 +76,13 @@ section {
 }
 
 h1 {
-  margin: 0;
-  font-size: clamp(48px, 10vw, 120px);
-  text-align: center;
+    color: #ffffffb0;
+    font: Courier;
+    content: attr(data-bg-text);
+    font-size: 280px;
+    line-height: 1;
+    position: absolute;
+    bottom: -217px;
+    right: 10px;
+    z-index: 1;
 }
