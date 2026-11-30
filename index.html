@@ -4,19 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PARKiNG</title>
-  <div class="bg-text" data-bg-text="PARKiNG">
-</div>
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <header>
-    <nav aria-label="Main navigation">
+    <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu">
+      <img src="prknghands.png" alt="">
+    </button>
+    <nav id="site-menu" class="dropdown-menu" aria-label="Main navigation" hidden>
       <a href="index.html" aria-current="page">Home</a>
       <a href="live.html">Live</a>
       <a href="https://parkingbandus.bandcamp.com/merch" target="_blank" rel="noopener noreferrer">Merch</a>
       <a href="https://linktr.ee/parkingbandus" target="_blank" rel="noopener noreferrer">Listen</a>
     </nav>
   </header>
+
+  <div class="bg-text" data-bg-text="PARKiNG" aria-hidden="true"></div>
 
   <main>
     <section>
