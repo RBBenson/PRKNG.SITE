@@ -1,15 +1,3 @@
-/* Change these two colors to customize the site's look. */
-/* :root {
-  --background: #f4f6eb;
-  --text: #1f2933;
-}
-
-* {
-  box-sizing: border-box;
-} */
-
-
-
 :root {
   --background: #f7f7f7;
   --text: #1f2933;
@@ -76,6 +64,51 @@ section {
   align-content: center;
   justify-items: center;
   gap: 24px;
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home-title {
+  position: static;
+  color: var(--text);
+  font-size: clamp(36px, 8vw, 50px);
+  font-weight: 400;
+}
+
+.home-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.home-nav a {
+  color: inherit;
+  font-family: Courier, monospace;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-nav a:hover,
+.home-nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.home-image-slot {
+  width: min(80vw, 500px);
+}
+
+.home-image-slot img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 h1 {
