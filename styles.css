@@ -1,6 +1,6 @@
 :root {
   --background: #fafaea;
-  --text: #e20000;
+  --text: #00f5fd;
 }
 
 * {
@@ -18,8 +18,11 @@ header {
   position: absolute;
   top: 0;
   left: 0;
-  padding: 20px;
+  padding: 10px; /* Adjust padding to reduce size */
+  width: 100%; /* Ensure it spans the full width */
+  background: transparent; /* Optional: Ensure no background color */
 }
+
 
 section {
   min-height: 100vh;
@@ -49,11 +52,11 @@ h1 {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 12px;
+  gap: 42px;
 }
 
 .home-nav a {
-  color: rgb(0, 161, 193);
+  color: rgb(81, 177, 197);
   font-family: Helvetica, monospace;
   font-size: 18px;
   font-weight: 600;
@@ -123,11 +126,59 @@ h1 {
   height: auto;
 }
 
+/* this is contact info on home page */
+/*
+.home-nav {
+  position: absolute; 
+  right: 140px;
+  top: 160px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.home-nav a {
+  color: rgb(0, 161, 193);
+  font-family: Helvetica, monospace;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  
+}
+
+.home-nav a:hover,
+.home-nav a:focus-visible {
+  font-style: italic;
+  text-decoration: none;
+  font-family: Helvetica, fantasy;
+}
+
+*/
 /* Live page */
+
+.poster-container {
+  position: relative;
+  right: 200px;
+  top: 270px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.poster-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 250px; 
+  object-fit: contain;
+}
+
 .back-image-slot img {
   display: block;
-  width: 20vw;
-  max-width: 180px;
+  width: 5vw;
+  max-width: 120px;
   height: auto;
 }
 
@@ -187,7 +238,7 @@ h1 {
   justify-content: flex-end;
   min-height: 80px;
   padding: 20px;
-  border-top: 1px solid #1f293333;
+  border-top: none; /* Remove the line */
   color: var(--text);
   font-family: Courier, monospace;
   font-size: 16px;
