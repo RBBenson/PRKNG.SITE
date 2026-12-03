@@ -1,6 +1,6 @@
 :root {
-  --background: #f7f7f7;
-  --text: #1f2933;
+  --background: #fafaea;
+  --text: #e20000;
 }
 
 * {
@@ -11,7 +11,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: glacial indifference, Arial, Helvetica, sans-serif;
 }
 
 header {
@@ -44,22 +44,24 @@ h1 {
 /* Main page nav */
 .home-nav {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  flex-direction: row;
+  align-items: right;
   gap: 12px;
 }
 
 .home-nav a {
-  color: inherit;
+  color: rgb(0, 161, 193);
   font-family: Courier, monospace;
   font-size: 16px;
   font-weight: 600;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .home-nav a:hover,
 .home-nav a:focus-visible {
-  text-decoration: underline;
+  font-style: italic;
+  text-decoration: none;
+  font-family: Papyrus, fantasy;
 }
 
 /* Home page */
@@ -85,6 +87,35 @@ h1 {
 .home-image-slot img {
   display: block;
   width: 100%;
+  height: auto;
+}
+
+/* style with lizzie */
+.fleur-container {
+  position: relative;
+  width: 100%;
+  height: auto; 
+}
+
+.fleur-image {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  width: auto;
+  max-width: 100%;
+  height: 800px;
+  opacity: 1;
+}
+
+
+.parking-name-image {
+  position: absolute;
+  bottom: 40px;
+  left: 310px;
+  z-index: 1;
+  width: auto;
+  max-width: 300px;
   height: auto;
 }
 
