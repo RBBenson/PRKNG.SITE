@@ -11,7 +11,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--text);
-  font-family: glacial indifference, Arial, Helvetica, sans-serif;
+  font-family: Helvetica, Arial, Helvetica, sans-serif;
 }
 
 header {
@@ -43,25 +43,29 @@ h1 {
 
 /* Main page nav */
 .home-nav {
+  position: absolute; 
+  right: 140px;
+  top: 160px;
   display: flex;
   flex-direction: row;
-  align-items: right;
+  align-items: center;
   gap: 12px;
 }
 
 .home-nav a {
   color: rgb(0, 161, 193);
-  font-family: Courier, monospace;
-  font-size: 16px;
+  font-family: Helvetica, monospace;
+  font-size: 18px;
   font-weight: 600;
-  text-decoration: underline;
+  text-decoration: none;
+  
 }
 
 .home-nav a:hover,
 .home-nav a:focus-visible {
   font-style: italic;
   text-decoration: none;
-  font-family: Papyrus, fantasy;
+  font-family: Helvetica, fantasy;
 }
 
 /* Home page */
