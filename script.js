@@ -22,6 +22,6 @@ if (doorLink) {
   doorLink.addEventListener("click", function (event) {
     event.preventDefault();
 
-    this.outerHTML = `<span class="door-message">tickets available at door</span>`;
+    this.outerHTML = `<span class="door-message">tickets at door</span>`;
   });
 }
