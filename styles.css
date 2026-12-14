@@ -162,6 +162,7 @@ h1 {
   right: 200px;
   top: 270px;
   width: 100%;
+  gap: 20px;
   height: auto;
   display: flex;
   justify-content: flex-end;
@@ -174,6 +175,26 @@ h1 {
   width: 250px; 
   object-fit: contain;
 }
+.poster-links {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column; /* Stack the links vertically */
+  gap: 10px; /* Add space between the links */
+}
+
+.poster-links a {
+  color: grey;
+  font-family: Helvetica, sans-serif;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.poster-links a:hover {
+  font-style: italic;
+  text-decoration: none;
+  font-family: Helvetica, fantasy;
+}
+
 
 .back-image-slot img {
   display: block;
