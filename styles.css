@@ -275,14 +275,22 @@ h1 {
   }
 }
 
-/* Footer */
-.site-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  min-height: 80px;
-  padding: 20px;
-  color: var(--text);
-  font-family: Courier, monospace;
-  font-size: 16px;
+/* contact */
+.contact-info {
+  position: fixed;
+  bottom: 18px;
+  right: 60px;
+  z-index: 100;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  color: grey;
+}
+
+.contact-info a {
+  color: grey;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline dotted;
 }
